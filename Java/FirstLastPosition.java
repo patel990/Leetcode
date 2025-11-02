@@ -1,12 +1,12 @@
-class Solution {
+class Solution1 {
     public int[] searchRange(int[] nums, int target) {
-  int [] ans = {-1,-1};
-        ans[0] = search(nums, target, true);
-        if (ans[0] != -1){
-            ans[1] = search(nums,target,false);
-        } return ans;
+          int [] ans = {-1,-1};
+                ans[0] = search(nums, target, true);
+                if (ans[0] != -1){
+                    ans[1] = search(nums,target,false);
+                } return ans;
 
-    }
+            }
     int search (int [] nums,int target, boolean firstIndex){
         int start = 0;
         int end = nums.length-1;
